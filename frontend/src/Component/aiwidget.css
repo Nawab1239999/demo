@@ -1,0 +1,47 @@
+.ai-widget {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 320px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  border-radius: 12px;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  z-index: 9999;
+}
+.ai-header {
+  background: #2b6ef6;
+  color: white;
+  padding: 10px 12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  cursor:pointer;
+}
+.ai-body {
+  background: white;
+  max-height: 420px;
+  display:flex;
+  flex-direction:column;
+}
+.ai-history { padding: 10px; overflow:auto; max-height: 340px; }
+.ai-empty { color:#666; font-size:13px; }
+.ai-qna { margin-bottom:8px; }
+.ai-q { font-weight:600; font-size:13px; }
+.ai-a { font-size:13px; color:#333; margin-top:4px; }
+.ai-input { padding:8px; border-top:1px solid #eee; display:flex; gap:8px; }
+.ai-input input { flex:1; padding:8px; border-radius:6px; border:1px solid #ddd; }
+.ai-input button { background:#2b6ef6; color:white; border:none; padding:8px 12px; border-radius:6px; cursor:pointer; }
+.ai-widget.open { width: 340px; }
+
+/* spinner */
+.ai-spinner {
+  display:inline-block;
+  width:18px;
+  height:18px;
+  border:3px solid rgba(0,0,0,0.08);
+  border-top-color:#2b6ef6;
+  border-radius:50%;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
